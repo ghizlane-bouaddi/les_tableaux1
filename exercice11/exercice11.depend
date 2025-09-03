@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756911638 source:c:\users\youcode\documents\les_tableau_sas\exercice11\main.c
+	<stdio.h>
+	<stdlib.h>
+
